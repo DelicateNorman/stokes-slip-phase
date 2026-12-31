@@ -1,0 +1,8 @@
+h=1/2 b=1 epsilon=4/5 N=48, normalized wall speed in units of 1e-8
+cos 1 sin 0 (67938387, 67938388)
+cos 3/5 sin 4/5 (69678975, 69678976)
+cos 0 sin 1 (71877820, 71877821)
+cos -1 sin 0 (74728599, 74728600)
+11 negative controls rejected
+4 independent block iterations match truncated central values to 1e-12
+height squared sums [1, 6, 30, 140, 630, 2772, 12012, 51480, 218790, 923780]

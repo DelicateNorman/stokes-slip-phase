@@ -1,0 +1,12 @@
+# Selected technical record
+
+Prepared with OpenAI Codex (gpt-6.3-astra high).
+
+1. Checked the pressure-driven sinusoidal pattern study by Kumar, Datta and Kalyanasundaram. Their phase discussion uses a lubrication law. Distinguished the configuration of Choudhary, Datta and Jain, where flow follows the stripes. Searched for work on shifted patterns, opposing sinusoidal Navier walls, relative phase and transverse permeability. We found no general answer for the precise model in the proposal. Search coverage is incomplete.
+2. Fixed the period at two pi and used the half-height as the independent geometric scale. By symmetry the two mean wall stresses are equal. Tested the zero-modulation limit against ordinary Poiseuille flow with uniform slip.
+3. Obtained the two eigenvalues for the wall map from odd and even stream functions. Used the dissipation principle for their dependence on Fourier order. Checked that the difference gives positive, decreasing coupling.
+4. Expanded the wall stress recurrence in excursions of the Fourier index. The all-positive weights prove the extremum at zero. For monotonicity, signed switches in a two-state chain yield a negative covariance bound. Checked counting of distinguished visits by an independent integer recurrence through length twenty.
+5. For the wider-channel estimate, subtracted one from the heights so that the first mode drops out of the bound for adverse harmonics. Checked the geometric series estimate using a lower bound for the exponential at five.
+6. An exploratory floating-point scan with an approximate tail did not reveal a reversal. It establishes no inequalities. For the fixed benchmark, used integer intervals and a rigorous excursion tail at Fourier order 48. Compared four results with simultaneous iteration on all modes, using direct hyperbolic functions and separate wall components.
+7. Tried negative and zero parameters, bad cutoffs, invalid phase coordinates, incorrectly ordered phases and false reversal claims. The eleven negative controls failed as expected. Retained the finite bounds and the stated sufficient regimes only.
+8. Strengthened the derivative estimates by retaining the two compulsory first-mode visits surrounding a higher marked visit. Checked the resulting exponential tail against a geometric second moment at ratio 1/36. In the weak-modulation estimate counted every single switch at height one, using the lower bound on each nonswitch weight from the wall eigenvalue ratio. The previous estimates are retained in §§3–4 of the proof for comparison.
